@@ -6,4 +6,4 @@ const route = express.Router();
 
 route.get("/get-data", FirstController.TestingAPI);
 
-module.exports = route;
+module.exports = route; 
